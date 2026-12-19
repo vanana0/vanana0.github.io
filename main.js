@@ -9,7 +9,21 @@
     dialog.showModal();
     dialog.querySelector("[data-close]")?.focus({preventScroll:true});
   }
-  document.querySelectorAll("[data-resume]").forEach(button => button.addEventListener("click", () => open(resume, button)));
+  // The download link is the single source of truth for the actual PDF.
+  const resumeDownload = document.getElementById("resume-download");
+  const resumeFrame = document.getElementById("resume-pdf");
+  const resumeOpen = document.getElementById("resume-open");
+  const resumeFileName = document.getElementById("resume-file-name");
+
+  document.querySelectorAll("[data-resume]").forEach(button => button.addEventListener("click", () => {
+    const pdfUrl = resumeDownload.href;
+    resumeOpen.href = pdfUrl;
+    resumeFileName.textContent = decodeURIComponent(new URL(pdfUrl).pathname.split("/").pop());
+    if (resumeFrame.getAttribute("src") !== pdfUrl) {
+      resumeFrame.src = pdfUrl;
+    }
+    open(resume, button);
+  }));
   document.querySelectorAll("[data-project]").forEach(button => button.addEventListener("click", () => {
     document.getElementById("project-dialog-title").textContent = button.dataset.project;
     const img = document.getElementById("project-image");

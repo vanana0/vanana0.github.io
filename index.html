@@ -147,36 +147,23 @@
 <dialog id="resume-dialog" class="viewer" aria-labelledby="resume-title">
   <div class="viewer-inner">
     <header class="viewer-header">
-      <div><h2 id="resume-title">My résumé</h2><p>Vannie Broñosa · Draft</p></div>
+      <div><h2 id="resume-title">My résumé</h2><p>Vannie Broñosa</p></div>
       <button type="button" class="close-icon" data-close aria-label="Close résumé viewer">×</button>
     </header>
     <div class="viewer-toolbar">
-      <span class="file-name">Vannie_Bronosa_Resume_Draft.pdf</span>
-      <span class="page-count" aria-label="One page">1 / 1</span>
+      <span class="file-name" id="resume-file-name"></span>
+      <a id="resume-open" target="_blank" rel="noopener">Open PDF in new tab ↗</a>
     </div>
-    <div class="resume-scroll" tabindex="0" aria-label="Résumé preview">
-      <article class="resume-paper">
-        <p class="resume-draft">DRAFT RÉSUMÉ · FOR REVIEW</p>
-        <h3>Vannie Broñosa</h3>
-        <p class="resume-role">IT Operations Analyst · Philippines</p>
-        <div class="resume-rule"></div>
-        <h4>Professional summary</h4>
-        <p>IT Operations Analyst with a programming background and hands-on experience in cloud infrastructure, systems administration, and process automation. Focused on troubleshooting operational issues and maintaining dependable services.</p>
-        <h4>Professional experience</h4>
-        <p class="resume-job"><strong>IT Operations Analyst</strong><span>Nov 2024 – Present</span></p>
-        <p class="resume-company">Software Ventures International Corp.</p>
-        <ul><li>Cloud infrastructure administration and application support across AWS and Linux environments.</li><li>Supported disaster recovery, production failback, and connectivity validation.</li><li>Built automation workflows for metadata exports and recurring reporting.</li><li>Supported IAM access reviews, security remediation, and operational reliability.</li></ul>
-        <p class="resume-job"><strong>Programmer Trainee</strong><span>Jul – Nov 2024</span></p>
-        <p class="resume-company">Software Ventures International Corp.</p>
-        <p>Software development apprenticeship and hands-on technical training.</p>
-        <h4>Technical skills</h4>
-        <p><strong>Cloud &amp; systems:</strong> AWS EC2, S3, IAM, ELB, VPC, Linux, Docker, Nginx, Payara.</p>
-        <p><strong>Automation &amp; development:</strong> Python, Bash, n8n, AWS CLI, Java, JavaScript, HTML, CSS.</p>
-        <p><strong>Data &amp; reliability:</strong> Cassandra, MariaDB, PostgreSQL, Solr, RBAC, disaster recovery.</p>
-        <p class="resume-note">Draft based on portfolio information. Contact details and additional qualifications may be added after review.</p>
-      </article>
+    <div class="resume-scroll">
+      <iframe id="resume-pdf" class="resume-pdf" title="Résumé PDF preview"></iframe>
     </div>
-    <footer class="viewer-footer"><p>Draft résumé — review before sharing.</p><div class="viewer-actions"><button class="button outline" type="button" data-close>Close</button><a class="button primary" href="assets/Vannie_Bronosa_Resume_Draft.pdf" download="Vannie_Bronosa_Resume_Draft.pdf">Download PDF</a></div></footer>
+    <footer class="viewer-footer">
+      <p>If the preview is unavailable, open the PDF in a new tab.</p>
+      <div class="viewer-actions">
+        <button class="button outline" type="button" data-close>Close</button>
+        <a id="resume-download" class="button primary" href="assets/VannieBronosa_Resume.pdf" download="VannieBronosa_Resume.pdf">Download PDF</a>
+      </div>
+    </footer>
   </div>
 </dialog>
 <dialog id="project-dialog" class="project-dialog viewer" aria-labelledby="project-dialog-title">
