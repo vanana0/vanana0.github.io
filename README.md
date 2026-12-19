@@ -9,4 +9,4 @@ Responsive static website implemented in HTML, CSS, and plain JavaScript from th
 - `dist/main.js`: accessible résumé and project-preview dialogs.
 - `dist/assets/`: original Figma image files, local fonts, and draft résumé PDF.
 
-The résumé is a **draft for review**, not a verified final CV. Replace both the résumé preview and the PDF with the approved content before sharing publicly. Add preferred contact details and links when confirmed. Original internal/client identifiers, confidential infrastructure details, and contact addresses are not included.
+The résumé is a **draft for review**, not a verified final CV. Replace both the résumé preview and the PDF with the approved content before sharing publicly. Add preferred contact details and links when confirmed. Original internal/client identifiers, confidential infrastructure details, and contact addresses are not included. Thank you!
